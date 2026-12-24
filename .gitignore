@@ -15,3 +15,6 @@ venv/
 #Data files 
 data/raw/* 
 data/processed/*
+
+#Virtual environment 
+.venv/
